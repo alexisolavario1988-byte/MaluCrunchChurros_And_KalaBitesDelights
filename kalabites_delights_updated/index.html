@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KalaBites Delights | MaluCrunch Churros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#home"><span class="logo-icon">K<span>✦</span></span><span>KalaBites<small> DELIGHTS</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#story">The Story</a>
+    <a href="#products">All Products</a>
+    <a href="#beverages">Beverages</a>
+  </nav>
+  <div class="header-tools">
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products..."></label>
+    <button class="cart-button" id="openCart">Cart <span id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">KALABITES DELIGHTS PRESENTS</p>
+      <h1>Meet your new<br><em>favorite crunch.</em></h1>
+      <p class="hero-text">Enjoy the golden goodness of <strong>MaluCrunch Churros</strong> — crispy, sweet, and made to brighten your snack time. Pair your favorite churros with our refreshing beverages!</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#products">Shop All Products <span>→</span></a>
+        <a class="simple-link" href="#story">Discover our story ↗</a>
+      </div>
+      <div class="hero-points"><span>✦ Freshly made treats</span><span>✦ Sweet moments to share</span></div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-circle"></div>
+      <img src="https://images.unsplash.com/photo-1624371414361-e670edf4898d?auto=format&fit=crop&w=1000&q=85" alt="Golden churros served with chocolate dipping sauce">
+      <div class="hero-label">CRISPY<br><b>HAPPY</b><br>YUMMY!</div>
+      <div class="hero-caption">MALUCRUNCH CHURROS</div>
+    </div>
+    <div class="hero-ribbon">A LITTLE BITE OF HAPPINESS &nbsp; ✦ &nbsp; KALABITES DELIGHTS &nbsp; ✦ &nbsp; MADE TO SHARE</div>
+  </section>
+
+  <section class="story section" id="story">
+    <div class="section-label">A STORY BEHIND EVERY BITE</div>
+    <div class="story-grid">
+      <div><h2>More than a snack.<br><em>It's a little joy.</em></h2></div>
+      <div><p>KalaBites Delights was created to make snack time more special. Our featured treat, MaluCrunch Churros, brings people together through a simple combination of crisp texture and sweet flavor. We believe that even a small treat can turn an ordinary moment into a happy memory.</p>
+      <p>We prepare churros by mixing the dough, shaping it into ridged strips, frying until golden, then finishing with a sweet coating. Serve them warm with your favorite dip for a delightful bite!</p></div>
+    </div>
+    <div class="story-steps">
+      <article><span>01</span><h3>Mix the dough</h3><p>Combine the ingredients until a smooth, workable dough forms.</p></article>
+      <article><span>02</span><h3>Shape & cook</h3><p>Pipe the dough into churro strips and cook until golden and crisp.</p></article>
+      <article><span>03</span><h3>Add sweetness</h3><p>Coat with cinnamon sugar and serve with a delicious dip.</p></article>
+    </div>
+    <p class="story-note">Preparation description is a general product story. Adjust it to match your actual recipe and process.</p>
+  </section>
+
+  <section class="products-section section" id="products">
+    <div class="section-heading"><div><div class="section-label">FIND YOUR FAVORITE</div><h2>All <em>Products</em></h2></div><p>Explore our sweet treats, made for your snack cravings.</p></div>
+    <div class="product-grid" id="churrosGrid">
+      <article class="product-card" data-name="Classic MaluCrunch Churros" data-category="churros" data-price="75">
+        <div class="product-image"><img src="https://images.unsplash.com/photo-1624371414361-e670edf4898d?auto=format&fit=crop&w=700&q=80" alt="Classic churros"><span class="tag">BEST SELLER</span></div>
+        <div class="product-details"><div><h3>Classic MaluCrunch</h3><p>Golden churros with a cinnamon-sugar finish.</p></div><strong>₱75</strong></div>
+        <button class="add-btn">Add to Cart <span>＋</span></button>
+      </article>
+      <article class="product-card" data-name="Chocolate Dip Churros" data-category="churros" data-price="85">
+        <div class="product-image"><img src="https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?auto=format&fit=crop&w=700&q=80" alt="Churros with chocolate"><span class="tag">CHOCOLATE LOVE</span></div>
+        <div class="product-details"><div><h3>Chocolate Dip Churros</h3><p>Crispy churros with a rich chocolate dip.</p></div><strong>₱85</strong></div>
+        <button class="add-btn">Add to Cart <span>＋</span></button>
+      </article>
+      <article class="product-card" data-name="MaluCrunch Bites" data-category="churros" data-price="65">
+        <div class="product-image"><img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=700&q=80" alt="Sweet bite-sized snack"><span class="tag">SHAREABLE</span></div>
+        <div class="product-details"><div><h3>MaluCrunch Bites</h3><p>Bite-sized sweet treats for sharing.</p></div><strong>₱65</strong></div>
+        <button class="add-btn">Add to Cart <span>＋</span></button>
+      </article>
+    </div>
+  </section>
+
+  <section class="beverages-section section" id="beverages">
+    <div class="section-heading"><div><div class="section-label">SIP, RELAX & ENJOY</div><h2>Our <em>Beverages</em></h2></div><p>The perfect drinks to pair with your favorite churros.</p></div>
+    <div class="product-grid">
+      <article class="product-card" data-name="Coffee Jelly" data-category="beverage" data-price="55">
+        <div class="product-image drink-image"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="Iced coffee drink"><span class="tag">COFFEE FAVORITE</span></div>
+        <div class="product-details"><div><h3>Coffee Jelly</h3><p>A cool, creamy coffee treat with jelly.</p></div><strong>₱55</strong></div>
+        <button class="add-btn">Add to Cart <span>＋</span></button>
+      </article>
+      <article class="product-card" data-name="Refreshing Iced Tea" data-category="beverage" data-price="35">
+        <div class="product-image drink-image"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=80" alt="Glass of iced tea"><span class="tag">REFRESHING</span></div>
+        <div class="product-details"><div><h3>Iced Tea</h3><p>A refreshing chilled drink for any time.</p></div><strong>₱35</strong></div>
+        <button class="add-btn">Add to Cart <span>＋</span></button>
+      </article>
+    </div>
+  </section>
+
+  <section class="callout"><div><p>YOUR SNACK BREAK DESERVES THIS</p><h2>Crunch it. Sip it. Love it.</h2></div><a class="btn light" href="#products">Order your favorites →</a></section>
+</main>
+
+<footer class="footer"><a class="logo footer-logo" href="#home"><span class="logo-icon">K<span>✦</span></span><span>KalaBites<small> DELIGHTS</small></span></a><p>Sweet treats, refreshing drinks, and happy moments.</p><div>© <span id="year"></span> KalaBites Delights. All rights reserved.</div></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+  <div class="cart-head"><div><p class="section-label">YOUR SELECTION</p><h2>Shopping Cart</h2></div><button id="closeCart" class="close-btn" aria-label="Close cart">×</button></div>
+  <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is empty. Add a treat to get started!</p></div>
+  <div class="cart-total"><span>Total</span><strong id="cartTotal">₱0</strong></div>
+  <button class="btn primary checkout-open" id="checkoutOpen">Proceed to Checkout →</button>
+</aside>
+
+<div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+  <button class="close-btn modal-close" id="checkoutClose" aria-label="Close checkout">×</button>
+  <p class="section-label">ALMOST THERE!</p><h2 id="checkoutTitle">Checkout</h2>
+  <div id="checkoutSummary" class="checkout-summary"></div>
+  <form id="checkoutForm">
+    <label for="buyerName">Full name</label><input id="buyerName" required placeholder="Enter your name">
+    <label for="buyerContact">Contact number or email</label><input id="buyerContact" required placeholder="How can we contact you?">
+    <label for="buyerAddress">Delivery address / pickup details</label><textarea id="buyerAddress" required rows="2" placeholder="Enter your address or pickup details"></textarea>
+    <button class="btn primary" type="submit">Place Demo Order →</button>
+  </form>
+  <p id="checkoutMessage" class="checkout-message" role="status"></p>
+  <small class="demo-note">Front-end demo only. No real order, payment, or delivery is processed.</small>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
